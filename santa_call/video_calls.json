@@ -1,0 +1,368 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-12-03",
+  "base_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main",
+  "cdn_base_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main",
+  "categories": [
+    {
+      "category_id": "santa_claus",
+      "category_name": "Santa Claus",
+      "count": 6,
+      "items": [
+        {
+          "id": "santa_claus_01",
+          "title": "Santa Claus 01",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_01.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_01_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_01.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_01_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_01.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_01_thumb.jpg",
+          "duration": 18.0,
+          "source_url": "https://www.pinterest.com/pin/1088182328751406655/"
+        },
+        {
+          "id": "santa_claus_02",
+          "title": "Santa Claus 02",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_02.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_02_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_02.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_02_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_02.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_02_thumb.jpg",
+          "duration": 18.7,
+          "source_url": "https://www.pinterest.com/pin/689895236724055627/"
+        },
+        {
+          "id": "santa_claus_03",
+          "title": "Santa Claus 03",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_03.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_03_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_03.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_03_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_03.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_03_thumb.jpg",
+          "duration": 48.1,
+          "source_url": "https://www.pinterest.com/pin/684265737181117917/"
+        },
+        {
+          "id": "santa_claus_04",
+          "title": "Santa Claus 04",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_04.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_04_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_04.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_04_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_04.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_04_thumb.jpg",
+          "duration": 30.0,
+          "source_url": "https://www.pinterest.com/pin/946530046711344994/"
+        },
+        {
+          "id": "santa_claus_05",
+          "title": "Santa Claus 05",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_05.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_05_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_05.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_05_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_05.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_05_thumb.jpg",
+          "duration": 7.0,
+          "source_url": "https://www.pinterest.com/pin/1137510818411985533/"
+        },
+        {
+          "id": "santa_claus_06",
+          "title": "Santa Claus 06",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_06.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_claus/santa_claus_06_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_06.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_claus/santa_claus_06_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_claus/santa_claus_06.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_claus/santa_claus_06_thumb.jpg",
+          "duration": 26.4,
+          "source_url": "https://www.pinterest.com/pin/902338475398177863/"
+        }
+      ]
+    },
+    {
+      "category_id": "jolly_santa",
+      "category_name": "Jolly Santa",
+      "count": 3,
+      "items": [
+        {
+          "id": "jolly_santa_01",
+          "title": "Jolly Santa 01",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_01.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_01_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_01.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_01_thumb.jpg",
+          "relative_path": "santa_call/videocall/jolly_santa/jolly_santa_01.mp4",
+          "relative_thumb_path": "santa_call/videocall/jolly_santa/jolly_santa_01_thumb.jpg",
+          "duration": 10.4,
+          "source_url": "https://www.pinterest.com/pin/1145603223978055203/"
+        },
+        {
+          "id": "jolly_santa_02",
+          "title": "Jolly Santa 02",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_02.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_02_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_02.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_02_thumb.jpg",
+          "relative_path": "santa_call/videocall/jolly_santa/jolly_santa_02.mp4",
+          "relative_thumb_path": "santa_call/videocall/jolly_santa/jolly_santa_02_thumb.jpg",
+          "duration": 15.9,
+          "source_url": "https://www.pinterest.com/pin/1130403575257967111/"
+        },
+        {
+          "id": "jolly_santa_03",
+          "title": "Jolly Santa 03",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_03.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/jolly_santa/jolly_santa_03_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_03.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/jolly_santa/jolly_santa_03_thumb.jpg",
+          "relative_path": "santa_call/videocall/jolly_santa/jolly_santa_03.mp4",
+          "relative_thumb_path": "santa_call/videocall/jolly_santa/jolly_santa_03_thumb.jpg",
+          "duration": 8.0,
+          "source_url": "https://www.pinterest.com/pin/967077720002061796/"
+        }
+      ]
+    },
+    {
+      "category_id": "santa_babe",
+      "category_name": "Santa Babe",
+      "count": 5,
+      "items": [
+        {
+          "id": "santa_babe_01",
+          "title": "Santa Babe 01",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_01.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_01_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_01.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_01_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_babe/santa_babe_01.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_babe/santa_babe_01_thumb.jpg",
+          "duration": 68.6,
+          "source_url": "https://www.pinterest.com/pin/490048003220299386/"
+        },
+        {
+          "id": "santa_babe_02",
+          "title": "Santa Babe 02",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_02.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_02_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_02.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_02_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_babe/santa_babe_02.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_babe/santa_babe_02_thumb.jpg",
+          "duration": 10.8,
+          "source_url": "https://www.pinterest.com/pin/1133992381197261941/"
+        },
+        {
+          "id": "santa_babe_03",
+          "title": "Santa Babe 03",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_03.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_03_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_03.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_03_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_babe/santa_babe_03.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_babe/santa_babe_03_thumb.jpg",
+          "duration": 10.4,
+          "source_url": "https://www.pinterest.com/pin/1139762618192369354/"
+        },
+        {
+          "id": "santa_babe_04",
+          "title": "Santa Babe 04",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_04.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_04_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_04.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_04_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_babe/santa_babe_04.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_babe/santa_babe_04_thumb.jpg",
+          "duration": 20.0,
+          "source_url": "https://www.pinterest.com/pin/907123549946340334/"
+        },
+        {
+          "id": "santa_babe_05",
+          "title": "Santa Babe 05",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_05.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_babe/santa_babe_05_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_05.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_babe/santa_babe_05_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_babe/santa_babe_05.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_babe/santa_babe_05_thumb.jpg",
+          "duration": 26.7,
+          "source_url": "https://www.pinterest.com/pin/759701030928360129/"
+        }
+      ]
+    },
+    {
+      "category_id": "santa_dance",
+      "category_name": "Santa Dance",
+      "count": 4,
+      "items": [
+        {
+          "id": "santa_dance_01",
+          "title": "Santa Dance 01",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_01.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_01_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_01.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_01_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_dance/santa_dance_01.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_dance/santa_dance_01_thumb.jpg",
+          "duration": 12.4,
+          "source_url": "https://www.pinterest.com/pin/1145603223979317160/"
+        },
+        {
+          "id": "santa_dance_02",
+          "title": "Santa Dance 02",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_02.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_02_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_02.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_02_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_dance/santa_dance_02.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_dance/santa_dance_02_thumb.jpg",
+          "duration": 13.5,
+          "source_url": "https://www.pinterest.com/pin/1008736016552252037/"
+        },
+        {
+          "id": "santa_dance_03",
+          "title": "Santa Dance 03",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_03.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_03_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_03.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_03_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_dance/santa_dance_03.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_dance/santa_dance_03_thumb.jpg",
+          "duration": 10.5,
+          "source_url": "https://www.pinterest.com/pin/887490670305103390/"
+        },
+        {
+          "id": "santa_dance_04",
+          "title": "Santa Dance 04",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_04.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_dance/santa_dance_04_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_04.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_dance/santa_dance_04_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_dance/santa_dance_04.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_dance/santa_dance_04_thumb.jpg",
+          "duration": 13.0,
+          "source_url": "https://www.pinterest.com/pin/1094937728153917033/"
+        }
+      ]
+    },
+    {
+      "category_id": "santa_hunk",
+      "category_name": "Santa Hunk",
+      "count": 7,
+      "items": [
+        {
+          "id": "santa_hunk_01",
+          "title": "Santa Hunk 01",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_01.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_01_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_01.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_01_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_01.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_01_thumb.jpg",
+          "duration": 42.3,
+          "source_url": "https://www.pinterest.com/pin/734649757998617761/"
+        },
+        {
+          "id": "santa_hunk_02",
+          "title": "Santa Hunk 02",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_02.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_02_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_02.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_02_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_02.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_02_thumb.jpg",
+          "duration": 18.4,
+          "source_url": "https://www.pinterest.com/pin/498492252527063932/"
+        },
+        {
+          "id": "santa_hunk_03",
+          "title": "Santa Hunk 03",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_03.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_03_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_03.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_03_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_03.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_03_thumb.jpg",
+          "duration": 8.6,
+          "source_url": "https://www.pinterest.com/pin/527202700149410739/"
+        },
+        {
+          "id": "santa_hunk_04",
+          "title": "Santa Hunk 04",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_04.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_04_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_04.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_04_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_04.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_04_thumb.jpg",
+          "duration": 10.6,
+          "source_url": "https://www.pinterest.com/pin/1145603223962923391/"
+        },
+        {
+          "id": "santa_hunk_05",
+          "title": "Santa Hunk 05",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_05.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_05_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_05.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_05_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_05.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_05_thumb.jpg",
+          "duration": 39.1,
+          "source_url": "https://www.pinterest.com/pin/967499932424219729/"
+        },
+        {
+          "id": "santa_hunk_06",
+          "title": "Santa Hunk 06",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_06.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_06_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_06.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_06_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_06.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_06_thumb.jpg",
+          "duration": 16.7,
+          "source_url": "https://www.pinterest.com/pin/883057439441807371/"
+        },
+        {
+          "id": "santa_hunk_07",
+          "title": "Santa Hunk 07",
+          "media_type": "video",
+          "video_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_07.mp4",
+          "thumbnail_url": "https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/videocall/santa_hunk/santa_hunk_07_thumb.jpg",
+          "cdn_video_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_07.mp4",
+          "cdn_thumbnail_url": "https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/videocall/santa_hunk/santa_hunk_07_thumb.jpg",
+          "relative_path": "santa_call/videocall/santa_hunk/santa_hunk_07.mp4",
+          "relative_thumb_path": "santa_call/videocall/santa_hunk/santa_hunk_07_thumb.jpg",
+          "duration": 5.0,
+          "source_url": "https://www.pinterest.com/pin/735283076704593270/"
+        }
+      ]
+    }
+  ]
+}

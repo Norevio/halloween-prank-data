@@ -137,3 +137,32 @@ halloween-prank-data/
 | **Jumpscare** | Video Call | 4 | `data/video_calls/jumpscare/` |
 | **Explore** | Explore | 9 | `data/explore/` |
 | **Tổng cộng** | | **35** | |
+
+---
+
+## 🎅 Santa Call Data API
+
+Dữ liệu Santa Call lưu trong thư mục `santa_call/` gồm `explore/` và `videocall/` chia theo từng type.
+
+### API Endpoints (`santa_call/`)
+- **Tất cả dữ liệu (Raw / CDN)**:
+  - `https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/data.json`
+  - `https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/data.json`
+- **Video Calls (Raw / CDN)**:
+  - `https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/video_calls.json`
+  - `https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/video_calls.json`
+- **Explore (Raw / CDN)**:
+  - `https://raw.githubusercontent.com/Norevio/halloween-prank-data/main/santa_call/explore.json`
+  - `https://cdn.jsdelivr.net/gh/Norevio/halloween-prank-data@main/santa_call/explore.json`
+
+### Thống kê danh mục Santa Call
+
+| Danh mục | Loại | Số lượng | Thư mục |
+| :--- | :--- | :--- | :--- |
+| **Santa Claus** | Video Call | 6 | `santa_call/videocall/santa_claus/` |
+| **Jolly Santa** | Video Call | 3 | `santa_call/videocall/jolly_santa/` |
+| **Santa Babe** | Video Call | 5 | `santa_call/videocall/santa_babe/` |
+| **Santa Dance** | Video Call | 4 | `santa_call/videocall/santa_dance/` |
+| **Santa Hunk** | Video Call | 7 | `santa_call/videocall/santa_hunk/` |
+| **Explore** | Explore | 9 | `santa_call/explore/` |
+| **Tổng cộng** | | **34** | |
